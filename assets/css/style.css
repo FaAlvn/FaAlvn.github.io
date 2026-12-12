@@ -48,3 +48,12 @@ h3 { font-size:17px; line-height:1.45; font-weight:600; }
 @media(max-width:650px) { .container,.nav-wrap { width:calc(100% - 32px); } .nav-links { gap:6px 14px; } .nav-links a { font-size:12px; } html { scroll-padding-top:180px; } main { padding-top:32px; } .intro-grid { grid-template-columns:1fr; gap:20px; } .profile { grid-row:1; width:min(220px,100%); justify-self:center; } .entry,.publication { grid-template-columns:1fr; gap:3px; } .entry-date,.pub-year { padding-top:0; } h2 { font-size:24px; } .content-section { margin-top:32px; } .gallery-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; } }
 @media(max-width:420px) { .gallery-grid { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+.cv-icon {
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: inherit;
+    line-height: 1;
+}
